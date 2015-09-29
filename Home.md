@@ -9,7 +9,7 @@
 ## Participants
 
 1. Allan Anbalagan - allan.anbalagan@gmail.com
-1. Loewen Cavill - loewencavill@mevsd.net
+1. Loewen Cavill - loewencavill@mevsd.net - 8ZM1TF1, CII6P074
 1. Gino Detore - gdetore3@gmail.com - 4FX8QD1, CII6P046 (but will use own laptop)
 1. Alex Hardewig - ahardewig@gmail.com, alexanderhardewig@mevsd.net, 1ZM1TF1, CII6P073
 1. Carlos Perez - cpoviedo21@hotmail.com - 36930124405 (need 7 character service tag)
